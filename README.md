@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Naiara Ribeiro 👋
 
-<!--
-**naiarasoaresdeabril/naiarasoaresdeabril** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 8+ years in industrial operations & process control  
+💻 Systems Development student | Python enthusiast  
+🌍 Transitioning to tech | Seeking remote opportunities  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies I'm learning
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+---
+
+## 📚 Currently studying
+
+- Python & Object-Oriented Programming
+- Systems Development (Technical Degree)
+- Git & GitHub for version control
+
+---
+
+## 🌱 About me
+
+- 🏭 Background in water treatment and industrial cooling systems
+- 📊 Passionate about automation and process optimization
+- 📸 Nature photography as a creative outlet
+- 🇧🇷 Based in Brazil | Open to remote work worldwide
+
+---
+
+## 🌐 Languages
+
+- 🇧🇷 Portuguese — Native
+- 🇺🇸 English — Upper Intermediate (B2)
+
+---
+
+## 📫 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/naiara-ribeiro-2197b3254)
