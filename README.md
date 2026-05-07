@@ -1,4 +1,4 @@
-# Hi, I'm Naiara Ribeiro 👋
+# Hi, I'm Naiara Soares 👋
 
 🔧 8+ years in industrial operations & process control  
 💻 Systems Development student | Python enthusiast  
